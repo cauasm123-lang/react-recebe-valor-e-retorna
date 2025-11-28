@@ -1,0 +1,20 @@
+import { useState } from "react";
+
+export default function App() {
+  const [valor, setValor] = useState("");
+
+  return (
+    <div style={{ padding: 20 }}>
+      <h2>Digite um valor:</h2>
+
+      <input 
+        type="text"
+        value={valor}
+        onChange={(e) => setValor(e.target.value)}
+        placeholder="Escreva algo..."
+      />
+
+      <p>Valor retornado: {valor}</p>
+    </div>
+  );
+}
